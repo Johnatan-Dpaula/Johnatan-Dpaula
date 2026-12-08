@@ -1,25 +1,20 @@
-# Bem-vindo(a) ao meu perfil 😁
+![NEXAR — Design & Social Media](https://raw.githubusercontent.com/Johnatan-Dpaula/nexar-portfolio/main/assets/banner-nexar.svg)
 
- <div>
-   <a href="https://github.com/Johnatan-Dpaula">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Johnatan-Dpaula&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnatan-Dpaula&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-    
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
-<br>
- 
-### Para me conhecer um pouco mais me segue nas redes abaixo ! 
- 
-<div> 
-  
-  <a href="https://www.instagram.com/johnatandpaula/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- <a href="https://discord.com/channels/1088801586102403082/1088801586102403085" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:johnatandepaula@hotmail.com.br"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+# Johnatan De Paula
+
+Designer e profissional de comunicação visual de Limeira - SP. Cuido do design e das redes sociais de empresas de todo o Brasil pela **NEXAR**.
+
+- 🎨 Design de marca e identidade visual
+- 📱 Conteúdo e gestão de redes sociais
+- 🔗 Página de links e atendimento pelo WhatsApp
+- 📈 Teste de ganchos e formatos, medição e melhoria contínua
+
+## Portfólio
+
+👉 **[nexar-portfolio](https://github.com/Johnatan-Dpaula/nexar-portfolio)** — projetos, imagens e descrições do meu trabalho.
+
+## Fale comigo
+
+[![Instagram Nexar](https://img.shields.io/badge/Nexar-%40nexarcomunicacaovisual-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nexarcomunicacaovisual/)
+[![WhatsApp](https://img.shields.io/badge/Or%C3%A7amento-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5519987653877)
+[![Instagram pessoal](https://img.shields.io/badge/Pessoal-%40johnatandpaula-031833?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/johnatandpaula/)
