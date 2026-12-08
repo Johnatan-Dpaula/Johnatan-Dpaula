@@ -1,5 +1,3 @@
-![NEXAR — Design & Social Media](https://raw.githubusercontent.com/Johnatan-Dpaula/nexar-portfolio/main/assets/banner-nexar.svg)
-
 # Johnatan De Paula
 
 Designer e profissional de comunicação visual de Limeira - SP. Cuido do design e das redes sociais de empresas de todo o Brasil pela **NEXAR**.
@@ -9,9 +7,6 @@ Designer e profissional de comunicação visual de Limeira - SP. Cuido do design
 - 🔗 Página de links e atendimento pelo WhatsApp
 - 📈 Teste de ganchos e formatos, medição e melhoria contínua
 
-## Portfólio
-
-👉 **[nexar-portfolio](https://github.com/Johnatan-Dpaula/nexar-portfolio)** — projetos, imagens e descrições do meu trabalho.
 
 ## Fale comigo
 
