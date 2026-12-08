@@ -1,12 +1,26 @@
 # Johnatan De Paula
 
-Designer e profissional de comunicação visual de Limeira - SP. Cuido do design e das redes sociais de empresas de todo o Brasil pela **NEXAR**.
+Programador em formação em **Análise e Desenvolvimento de Sistemas**, de Limeira - SP. Trabalho com desenvolvimento, design e comunicação visual pela **NEXAR**, atendendo empresas de todo o Brasil.
 
+Aqui no GitHub eu junto os dois mundos: código, automação e inteligência artificial aplicada a projetos reais de design, conteúdo e redes sociais.
+
+## O que eu faço
+
+- 💻 Desenvolvimento web e automação de processos
+- 🤖 Projetos com IA para conteúdo, atendimento e produtividade
 - 🎨 Design de marca e identidade visual
 - 📱 Conteúdo e gestão de redes sociais
-- 🔗 Página de links e atendimento pelo WhatsApp
-- 📈 Teste de ganchos e formatos, medição e melhoria contínua
+- 🔗 Páginas de links, landing pages e integração com WhatsApp
 
+## Tecnologias
+
+<div>
+  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img align="center" alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="CSS3" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+  <img align="center" alt="GitHub" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
+</div>
 
 ## Fale comigo
 
